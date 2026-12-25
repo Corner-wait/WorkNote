@@ -2,22 +2,22 @@
 
 「网页版工作笔记」Android 客户端公开更新与安装包分发仓库。
 
-- **当前版本**：`v1.7.9`（`versionCode: 10709`）
-- **GitHub Release 下载**：[WorkNote-1.7.9.apk](https://github.com/Corner-wait/WorkNote/releases/download/v1.7.9/WorkNote-1.7.9.apk)
-- **jsDelivr 镜像下载**：[WorkNote-1.7.9.apk](https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/apk/WorkNote-1.7.9.apk)
-- **SHA-256**：`591b116f6cce56e2fda466098f9698478042ee8b32611d6dc91e11df090a8139`
+- **当前版本**：`v1.9.0`（`versionCode: 10900`）
+- **GitHub Release 下载**：[WorkNote-1.9.0.apk](https://github.com/Corner-wait/WorkNote/releases/download/v1.9.0/WorkNote-1.9.0.apk)
+- **jsDelivr 镜像下载**：[WorkNote-1.9.0.apk](https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/apk/WorkNote-1.9.0.apk)
+- **SHA-256**：`ace2d80091dfc9ac4032ef6a3e2f9bf189f41472c19c903320e8f46820daa586`
 
 ## version.json 结构
 
 ```json
 {
-    "versionCode":  10709,
-    "versionName":  "1.7.9",
-    "changelog":  "优化 GitHub 同步速度：仅本地改动时走 4 请求快速通道；远端变动时按树哈希增量拉取正文与索引；图片按 SHA-1 比对跳过重复下载。",
-    "apkUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/v1.7.9/WorkNote-1.7.9.apk",
+    "versionCode":  10900,
+    "versionName":  "1.9.0",
+    "changelog":  "同步防示例笔记覆盖、全端待办与滚轮时间选择器（含农历）、统一4点功能菜单与多选/4格式分享、两段式侧滑与零掉帧优化、新增桌面待办小组件。",
+    "apkUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/v1.9.0/WorkNote-1.9.0.apk",
     "apkMirrors":  [
-                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/apk/WorkNote-1.7.9.apk"
+                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/apk/WorkNote-1.9.0.apk"
                    ],
-    "sha256":  "591b116f6cce56e2fda466098f9698478042ee8b32611d6dc91e11df090a8139"
+    "sha256":  "ace2d80091dfc9ac4032ef6a3e2f9bf189f41472c19c903320e8f46820daa586"
 }
 ```
