@@ -1,10 +1,10 @@
 {
-    "versionCode":  10903,
-    "versionName":  "1.9.3",
-    "changelog":  "修复正文滑动误退出与返回后偶发点不开笔记问题；优化冰雾蓝等配色下选中笔记与笔记本的液态玻璃色阶适配",
-    "apkUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/v1.9.3/WorkNote-1.9.3.apk",
+    "versionCode":  10904,
+    "versionName":  "1.9.4",
+    "changelog":  "首页去色并移除顶部大标题；紧凑化功能菜单与分享页并放大字体图标；取消笔记侧滑仅保留长按菜单；修复待办跨端同步并加快自动上传",
+    "apkUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/v1.9.4/WorkNote-1.9.4.apk",
     "apkMirrors":  [
-                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/apk/WorkNote-1.9.3.apk"
+                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/apk/WorkNote-1.9.4.apk"
                    ],
-    "sha256":  "89d4805e0ff2389ee1b71b8dd2802040a727b2c861f77d62a62f7ff7a891be56"
+    "sha256":  "43c85dc887ad9afea1bff5a5c22cf4f03d04db0b0de62613a164325385ce42b1"
 }
