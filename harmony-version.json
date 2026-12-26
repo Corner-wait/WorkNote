@@ -1,0 +1,12 @@
+{
+    "versionCode":  1000104,
+    "versionName":  "1.1.4",
+    "changelog":  "首页去色并移除顶部大标题；紧凑化功能菜单与分享页并放大字体图标；取消笔记侧滑仅保留长按菜单；修复待办跨端同步并加快自动上传",
+    "hapUrl":  "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.4.hap",
+    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.4/WorkNote-HarmonyOS-1.1.4.hap",
+    "hapMirrors":  [
+                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.4.hap",
+                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.4/WorkNote-HarmonyOS-1.1.4.hap"
+                   ],
+    "sha256":  "260098790533cbbf9580c41878f59ea8c2d08e78cb1a5244b0eab4bd2e407022"
+}
