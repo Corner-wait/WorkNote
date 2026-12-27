@@ -1,14 +1,14 @@
 {
-    "versionCode":  1000106,
-    "versionName":  "1.1.6",
-    "changelog":  "1. 修复鸿蒙客户端检查更新在网络失败时误报「已是最新版本」的问题；2. 升级为 5 源并发更新检查（优先 GitHub Pages 国内直连源 + Fastly/CF/jsDelivr/GitHub 镜像），避免 12 小时 CDN 缓存滞后；3. 更新弹窗新增备用镜像下载链接。",
-    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.6.hap",
-    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.6/WorkNote-HarmonyOS-1.1.6.hap",
+    "versionCode":  1000107,
+    "versionName":  "1.1.7",
+    "changelog":  "修复表格边框长按调宽误选文字、退出笔记光标残留以及优化笔记打开与侧滑返回无缝衔接。",
+    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.7.hap",
+    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.7/WorkNote-HarmonyOS-1.1.7.hap",
     "hapMirrors":  [
-                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.6.hap",
-                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.6.hap",
-                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.6.hap",
-                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.6/WorkNote-HarmonyOS-1.1.6.hap"
+                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.7.hap",
+                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.7.hap",
+                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.7.hap",
+                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.7/WorkNote-HarmonyOS-1.1.7.hap"
                    ],
-    "sha256":  "848049e7b7d3f0572127c0e1c1f1bc67435cd9f73bf1ee55c1d7e6bc687a9096"
+    "sha256":  "2cbef7303451bb633bcb134a563753d6d58572636e9d0a5214bbe2f56ad93350"
 }
