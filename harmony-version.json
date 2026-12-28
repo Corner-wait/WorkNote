@@ -1,14 +1,14 @@
 {
-    "versionCode":  1000107,
-    "versionName":  "1.1.7",
-    "changelog":  "修复表格边框长按调宽误选文字、退出笔记光标残留以及优化笔记打开与侧滑返回无缝衔接。",
-    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.7.hap",
-    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.7/WorkNote-HarmonyOS-1.1.7.hap",
+    "versionCode":  1000108,
+    "versionName":  "1.1.8",
+    "changelog":  "修复鸿蒙更新弹窗误导直接安装，新增电脑 hdc 覆盖安装步骤与数据保留提醒，并改为读取系统真实版本避免重复提示更新。",
+    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.8.hap",
+    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.8/WorkNote-HarmonyOS-1.1.8.hap",
     "hapMirrors":  [
-                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.7.hap",
-                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.7.hap",
-                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.7.hap",
-                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.7/WorkNote-HarmonyOS-1.1.7.hap"
+                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.8.hap",
+                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.8.hap",
+                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.8.hap",
+                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.8/WorkNote-HarmonyOS-1.1.8.hap"
                    ],
-    "sha256":  "2cbef7303451bb633bcb134a563753d6d58572636e9d0a5214bbe2f56ad93350"
+    "sha256":  "21c9c92c3dc5656b8e428d915f105eeb7dc03895b7176565148ce98c122b67f2"
 }
