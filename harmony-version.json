@@ -1,14 +1,14 @@
 {
-    "versionCode":  1000110,
-    "versionName":  "1.1.10",
-    "changelog":  "优化液态玻璃界面、搜索清空和键盘导航",
-    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.10.hap",
-    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.10/WorkNote-HarmonyOS-1.1.10.hap",
+    "versionCode":  1000111,
+    "versionName":  "1.1.11",
+    "changelog":  "修复真机测量系统液态玻璃透明度时的 ArkUI 组件上下文异常，保留液态玻璃与搜索交互优化",
+    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.11.hap",
+    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.11/WorkNote-HarmonyOS-1.1.11.hap",
     "hapMirrors":  [
-                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.10.hap",
-                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.10.hap",
-                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.10.hap",
-                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.10/WorkNote-HarmonyOS-1.1.10.hap"
+                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.11.hap",
+                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.11.hap",
+                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.11.hap",
+                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.11/WorkNote-HarmonyOS-1.1.11.hap"
                    ],
-    "sha256":  "ab02ddf1d9eebce96aa58c2c35dab7b2954a0954df6c5d5dd7ee173b4ee5220f"
+    "sha256":  "1397adf87f64aae237172c8bc8aef5e086c91d1d5af9004456ff2cf219d71066"
 }
