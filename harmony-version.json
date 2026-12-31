@@ -1,14 +1,14 @@
 {
-    "versionCode":  1000109,
-    "versionName":  "1.1.9",
-    "changelog":  "优化导出Word排版格式（参考华农学位论文模板）、仓库与令牌收纳进高级操作、新增笔记主页下拉安全同步（液态玻璃提示）与标题左右滑动查看",
-    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.9.hap",
-    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.9/WorkNote-HarmonyOS-1.1.9.hap",
+    "versionCode":  1000110,
+    "versionName":  "1.1.10",
+    "changelog":  "优化液态玻璃界面、搜索清空和键盘导航",
+    "hapUrl":  "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.10.hap",
+    "releaseUrl":  "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.10/WorkNote-HarmonyOS-1.1.10.hap",
     "hapMirrors":  [
-                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.9.hap",
-                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.9.hap",
-                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.9.hap",
-                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.9/WorkNote-HarmonyOS-1.1.9.hap"
+                       "https://corner-wait.github.io/WorkNote/hap/WorkNote-HarmonyOS-1.1.10.hap",
+                       "https://fastly.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.10.hap",
+                       "https://cdn.jsdelivr.net/gh/Corner-wait/WorkNote@main/hap/WorkNote-HarmonyOS-1.1.10.hap",
+                       "https://github.com/Corner-wait/WorkNote/releases/download/harmony-v1.1.10/WorkNote-HarmonyOS-1.1.10.hap"
                    ],
-    "sha256":  "7bb1be4b496ea946d839f0014c98ee7557118cc6494c65206c6b0258281c9f16"
+    "sha256":  "ab02ddf1d9eebce96aa58c2c35dab7b2954a0954df6c5d5dd7ee173b4ee5220f"
 }
